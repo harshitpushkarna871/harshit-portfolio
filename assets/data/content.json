@@ -1,0 +1,142 @@
+{
+  "hero": {
+    "name": "Harshit Pushkarna",
+    "tagline": "Full-stack developer.",
+    "study": "CSE (AIML) Student",
+    "typedStrings": [
+      "Full-stack developer",
+      "Creative UI + motion",
+      "Fast, clean web experiences"
+    ],
+    "highlights": [
+      "Web Apps",
+      "Creative Coding",
+      "UI/UX"
+    ]
+  },
+  "about": {
+    "paragraphs": [
+      "I’m Harshit Pushkarna, a CSE (AIML) student passionate about both technology and creativity. I specialize in web development (HTML, CSS, JavaScript) and have strong skills in C, C++, Java, Python, and SQL.",
+      "Alongside coding, I’m skilled in poster, photo, video, flex, and banner editing, as well as art and craft ideas that add a unique creative edge to my work. I also have hands-on experience in building School Management Systems and interactive digital solutions.",
+      "✨ My goal is to combine technical expertise, design, and creativity to deliver impactful and innovative projects."
+    ],
+    "highlights": [
+      {
+        "title": "Problem Solver",
+        "description": "Turning ideas into polished, working products."
+      },
+      {
+        "title": "Design + Code",
+        "description": "UI-focused builds with attention to detail."
+      },
+      {
+        "title": "Team Ready",
+        "description": "Open to internships and collaborations."
+      }
+    ]
+  },
+  "techStack": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Java",
+    "React",
+    "Node.js",
+    "SQL",
+    "Python",
+    "Git",
+    "Docker"
+  ],
+  "focusTags": [
+    "Frontend",
+    "Full Stack",
+    "AI Tools"
+  ],
+  "services": [
+    {
+      "title": "Web Development",
+      "description": "Responsive websites, landing pages, and web apps with clean code and smooth UX.",
+      "tags": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "title": "UI + Creative Design",
+      "description": "Modern, bold UI visuals with glassmorphism, gradients, and brand storytelling.",
+      "tags": ["Figma", "Branding", "Motion"]
+    },
+    {
+      "title": "Automation & Tools",
+      "description": "Smart utilities, dashboards, and AI-assisted workflows that save time.",
+      "tags": ["Python", "APIs", "SQL"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "AI Text Summarizer",
+      "description": "An AI-powered tool to summarize long text into clear, concise points.",
+      "tags": ["AI", "JavaScript", "UX"],
+      "liveUrl": "https://text-summari.netlify.app/",
+      "codeUrl": "https://github.com/harshitpushkarna871",
+      "thumbClass": "project-thumb-1"
+    },
+    {
+      "title": "School Management System",
+      "description": "Role-based dashboards, attendance tracking, and data management.",
+      "tags": ["Java", "SQL", "Admin"],
+      "liveUrl": "#contact",
+      "codeUrl": "https://github.com/harshitpushkarna871",
+      "thumbClass": "project-thumb-2"
+    },
+    {
+      "title": "Creative Portfolio System",
+      "description": "Interactive portfolio experience with chat assistant and animated stats.",
+      "tags": ["UI", "Animation", "Brand"],
+      "liveUrl": "#contact",
+      "codeUrl": "https://github.com/harshitpushkarna871",
+      "thumbClass": "project-thumb-3"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "PU Code Hackathon 3.0",
+      "description": "Participated in a university-level hackathon focused on innovation and collaboration.",
+      "meta": "Jan 2026"
+    },
+    {
+      "title": "Prompt Engineering",
+      "description": "Completed a short-term skill program under Parul Institute of Engineering & Technology.",
+      "meta": "Jan 2024"
+    },
+    {
+      "title": "Python by IBM",
+      "description": "Earned certification in Python fundamentals and practical programming.",
+      "meta": "IBM"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "HTML & CSS by Pearson",
+      "image": "assets/images/cert-html-css.jpg",
+      "alt": "HTML & CSS Certificate by Pearson"
+    },
+    {
+      "title": "JavaScript by Pearson",
+      "image": "assets/images/cert-js.jpg",
+      "alt": "JavaScript Certificate by Pearson"
+    },
+    {
+      "title": "PU Code Hackathon 3.0",
+      "image": "assets/images/cert-hackathon.jpeg",
+      "alt": "PU Code Hackathon 3.0 Certificate of Participation"
+    },
+    {
+      "title": "Python by IBM",
+      "image": "assets/images/cert-python.png",
+      "alt": "Python Certificate by IBM"
+    },
+    {
+      "title": "Prompt Engineering by Parul University",
+      "image": "assets/images/cert-prompt.jpeg",
+      "alt": "Prompt Engineering Certificate by Parul University"
+    }
+  ]
+}
